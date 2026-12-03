@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GiftOfTime | Find Opportunities</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <a class="logo" href="index.html">GiftOfTime</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="opportunities.html">Find Opportunities</a>
+            <a href="register.html">Register</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <h1>Find Volunteer Opportunities</h1>
+    
+        <p>Explore sample opportunities that match your interests.</p>
+    
+        <label for="search">Search opportunities</label>
+    
+        <input type="search" id="search"
+               placeholder="Search activities">
+    
+        <label for="category">Choose a category</label>
+    
+        <select id="category">
+            <option value="all">All Categories</option>
+            <option value="animal">Animal Care</option>
+            <option value="environment">Environment</option>
+            <option value="food">Food Assistance</option>
+            <option value="education">Education</option>
+        </select>
+    
+        <label for="location">Choose a location</label>
+    
+        <select id="location">
+            <option value="all">All Locations</option>
+            <option value="local">Local Community</option>
+            <option value="online">Online</option>
+        </select>
+    
+        <label for="availability">Availability</label>
+    
+        <select id="availability">
+            <option value="all">Any Time</option>
+            <option value="weekday">Weekdays</option>
+            <option value="weekend">Weekends</option>
+        </select>
+    
+        <button type="button" id="resetFilters">
+            Clear Filters
+        </button>
+    
+        <p id="resultCount" role="status"></p>
+        <p id="saveMessage" role="status"></p>
+    
+        <section class="card-grid" aria-label="Volunteer opportunities">
+    
+            <article class="activity opportunity"
+                     data-category="animal"
+                     data-location="local"
+                     data-availability="weekend">
+                     <img src="images/animal.jpg"
+     alt="Volunteer caring for a shelter dog">
+
+<h2>Animal Shelter Helper</h2>
+    
+                <h2>Animal Shelter Helper</h2>
+                <p>Help feed and care for shelter animals.</p>
+                <p>Local community | Weekends | 3 hours</p>
+    
+                <button type="button" class="save"
+                        data-name="Animal Shelter Helper">
+                    Save Animal Shelter Helper
+                </button>
+            </article>
+    
+            <article class="activity opportunity"
+                     data-category="environment"
+                     data-location="local"
+                     data-availability="weekend">
+                     <img src="images/environment.jpg"
+     alt="Volunteers cleaning a community park">
+    
+                <h2>Community Park Cleanup</h2>
+                <p>Help remove litter and protect nature.</p>
+                <p>Local community | Weekends | 2 hours</p>
+    
+                <button type="button" class="save"
+                        data-name="Community Park Cleanup">
+                    Save Community Park Cleanup
+                </button>
+            </article>
+    
+            <article class="activity opportunity"
+                     data-category="food"
+                     data-location="local"
+                     data-availability="weekday">
+                     <img src="images/food.jpg"
+     alt="Volunteers packing food donations">
+    
+                <h2>Food Bank Volunteer</h2>
+                <p>Organize and distribute food to families.</p>
+                <p>Local community | Weekdays | 4 hours</p>
+    
+                <button type="button" class="save"
+                        data-name="Food Bank Volunteer">
+                    Save Food Bank Volunteer
+                </button>
+            </article>
+    
+            <article class="activity opportunity"
+                     data-category="education"
+                     data-location="online"
+                     data-availability="weekday">
+                     <img src="images/education.jpg"
+     alt="Volunteer helping a student study">
+    
+                <h2>Student Tutor</h2>
+                <p>Help students improve their academic skills.</p>
+                <p>Online | Weekdays | 2 hours</p>
+    
+                <button type="button" class="save"
+                        data-name="Student Tutor">
+                    Save Student Tutor
+                </button>
+            </article>
+    
+        </section>
+    
+        <a class="button" href="register.html">
+            Register to Volunteer
+        </a>
+    
+    </main>
+    <footer>
+        <p>GiftOfTime | CSIS 1570 Final Project</p>
+    </footer>
+
+</body>
+</html>
